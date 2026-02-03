@@ -1,0 +1,51 @@
+
+Table of Contents
+
+1. [Program Overview]
+2. [Features]
+3. [Setup Instructions]
+   - [Prerequisites]
+   - [Installation]
+4. [Troubleshooting]
+5. [Contact Information]
+
+---
+
+1. Program Overview
+
+Welcome to LOFT. This application is designed to searh for properties that meet specified criteria, manage and display detailed property information, perform various property-related calculations.
+
+
+2. Features
+
+- **Property Information Display**: display detailed property information, including images, prices, and various features such as the number of beds, baths, cars, and square footage.
+- **Calculations**: Perform property-related calculations eg. loan and bond calculations and average are price.
+-**Map**: Integrates google maps  in searching for properties
+
+3. Setup Instructions
+
+If you will be opening the program in the delphi IDE:
+
+1. **Delphi IDE**: Ensure you have the Delphi IDE installed.
+2. **TMS VCL UI Pack**: Required for advanced panel components.
+3. **Windows Media Player**: Required for video playback functionality.
+
+Default Email: test@gmail.com
+Default Password: #dm1N123
+
+If you are just using the exe file nothing needed
+
+
+4. Troubleshooting
+**Sizing Error**
+-The application may not be displayed correctly on smaller screens. If this is the case a warning message will be presented to the user. Using a larger monitor will rectify this.
+
+**Freezing or crashing**
+-The program dyanmically creates several panels during many processes. This may result in the program freezing or crashing. If this is the case consider waiting a minute or two before scrolling down the dynamically created sections (Home,Details,Saved). If the freezing and/or crashing still persists, using a computer with better specifications is the only way to rectify this issue.
+
+**SSL Error**
+-Due to reasons not currently known the email function does not work and thus the program will default to a message containing the relevant code
+
+5. Contact Information
+For further assistance, please contact the developer at:
+Email: 2020133@settlers.org.za

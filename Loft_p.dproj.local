@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>1899-12-30 00:00:00.000.851,C:\Users\STUDENT\Desktop\2024 PAT\LoftGUI_u.pas=C:\Users\STUDENT\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.038,C:\Users\STUDENT\Desktop\2024 PAT\MapGUI_u.dfm=C:\Users\STUDENT\Desktop\2024 PAT\Unit1.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.415,C:\Users\mandlagagayi\Desktop\2024 PAT\clsCalculator.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.369,C:\Users\mandlagagayi\Desktop\2024 PAT\DetailsGUI_u.dfm=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.497,C:\Users\mandlagagayi\Desktop\2024 PAT\ProfileGUI_u.dfm=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit2.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.373,C:\Users\mandlagagayi\Desktop\2024 PAT\clsCalculator_u.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.819,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.448,=C:\Users\STUDENT\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.669,=C:\Users\STUDENT\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.038,C:\Users\STUDENT\Desktop\2024 PAT\MapGUI_u.pas=C:\Users\STUDENT\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.785,=C:\Users\mandlagagayi\Documents\Embarcadero\Studio\23.0\Imports\WMPLib_TLB.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.369,C:\Users\mandlagagayi\Desktop\2024 PAT\DetailsGUI_u.pas=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.942,C:\Users\mandlagagayi\Desktop\2024 PAT\Saved_ListingGUI_u.dfm=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.780,=C:\Users\mandlagagayi\Desktop\2024 PAT\clsCalc_u.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.811,C:\Users\mandlagagayi\Desktop\2024 PAT\LoginGUI_u.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.554,=C:\Users\mandlagagayi\Desktop\Gagayi, Iviwe - PAT Phase 2\Gagayi, Iviwe - PAT Phase 2\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.670,C:\Users\mandlagagayi\Desktop\Gagayi, Iviwe - PAT Phase 2\Gagayi, Iviwe - PAT Phase 2\2024 PAT\HelpGUI_u.pas=C:\Users\mandlagagayi\Desktop\Gagayi, Iviwe - PAT Phase 2\Gagayi, Iviwe - PAT Phase 2\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.769,C:\Users\STUDENT\Desktop\2024 PAT\Loft_p.dproj=C:\Users\STUDENT\Documents\Embarcadero\Studio\Projects\Project1.dproj</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.497,C:\Users\mandlagagayi\Desktop\2024 PAT\ProfileGUI_u.pas=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit2.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.677,C:\Users\mandlagagayi\Documents\Embarcadero\Studio\23.0\Imports\WMPLib_TLB.pas=</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.451,C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas=C:\Users\mandlagagayi\Desktop\2024 PAT\clsCalculator_u.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.685,C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas=C:\Users\mandlagagayi\Desktop\2024 PAT\dmLoft_u.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.229,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.832,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.911,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.851,C:\Users\STUDENT\Desktop\2024 PAT\LoftGUI_u.dfm=C:\Users\STUDENT\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.685,C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.dfm=C:\Users\mandlagagayi\Desktop\2024 PAT\dmLoft_u.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.893,C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.dfm=C:\Users\mandlagagayi\Desktop\2024 PAT\LoginGUI_u.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.961,=C:\Users\STUDENT\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.374,C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas=C:\Users\mandlagagayi\Desktop\2024 PAT\clsCalculator.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.460,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.357,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.560,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.670,C:\Users\mandlagagayi\Desktop\Gagayi, Iviwe - PAT Phase 2\Gagayi, Iviwe - PAT Phase 2\2024 PAT\HelpGUI_u.dfm=C:\Users\mandlagagayi\Desktop\Gagayi, Iviwe - PAT Phase 2\Gagayi, Iviwe - PAT Phase 2\2024 PAT\Unit1.dfm</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.942,C:\Users\mandlagagayi\Desktop\2024 PAT\Saved_ListingGUI_u.pas=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.893,C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas=C:\Users\mandlagagayi\Desktop\2024 PAT\LoginGUI_u.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.901,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.983,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.711,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+    <Transaction>1899-12-30 00:00:00.000.447,=C:\Users\mandlagagayi\Desktop\2024 PAT\Unit1.pas</Transaction>
+  </Transactions>
+	<ProjectSortOrder AutoSort="0" SortType="0">
+    <File Path="DetailsGUI_u.pas"/>
+    <File Path="DetailsGUI_u.dfm"/>
+    <File Path="dmLoft_u.pas"/>
+    <File Path="dmLoft_u.dfm"/>
+    <File Path="LoftGUI_u.pas"/>
+    <File Path="LoftGUI_u.dfm"/>
+    <File Path="ProfileGUI_u.pas"/>
+    <File Path="ProfileGUI_u.dfm"/>
+    <File Path="Saved_ListingGUI_u.pas"/>
+    <File Path="Saved_ListingGUI_u.dfm"/>
+    <File Path="MapGUI_u.pas"/>
+    <File Path="MapGUI_u.dfm"/>
+    <File Path="clsCalc_u.pas"/>
+    <File Path="HelpGUI_u.pas"/>
+    <File Path="HelpGUI_u.dfm"/>
+  </ProjectSortOrder>
+</BorlandProject>
